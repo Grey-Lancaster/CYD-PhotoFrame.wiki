@@ -24,7 +24,7 @@ The **CYD PhotoFrame** is a feature-packed photo frame project designed to displ
 
 - [Hardware Requirements](./Hardware-Requirements)
 - [Software Requirements](./software-requirements)
-- [Setup Instructions](#setup-instructions)
+- [Setup Instructions](./setup-instructions)
 
 ---
 

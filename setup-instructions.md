@@ -39,14 +39,11 @@ This guide will walk you through setting up your **CYD PhotoFrame** from start t
 4. Click the **Upload** button in the PlatformIO toolbar.
 
 ### Using Precompiled `.bin` File
-1. Download the latest `.bin` file from the [Releases](https://github.com/your-repository/releases) page.
-2. Use the [ESP32 Flash Download Tool](https://www.espressif.com/en/support/download/other-tools) to flash the `.bin` file:
-   - Bootloader: `0x1000`
-   - Partition Table: `0x8000`
-   - Application: `0x10000`
-3. Click **Start** to flash.
+1. To install a precompiled `.bin` file, go to the [CYD PhotoFrame Installation Page](https://grey-lancaster.github.io/CYD-PhotoFrame/).
+2. Follow the instructions provided on that page to flash the firmware to your CYD PhotoFrame device.
 
 ---
+
 
 ## 4. Configure WiFi
 

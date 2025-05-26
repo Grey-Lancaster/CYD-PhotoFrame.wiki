@@ -71,11 +71,11 @@ To prepare a compatible `.wav` file for the CYD PhotoFrame:
 ### 🎧 Screenshot Example
 
 ![audacity](https://github.com/user-attachments/assets/d40a5bf0-e469-4b49-89b9-d7840d2da338)
-320x240 pixels**.
+
 
 
 ### Vanity Screen
-- Create a custom welcome screen (`vanity.jpg`) sized to **
+- Create a custom welcome screen (`vanity.jpg`) sized to **320x240 pixels**.
 
 - Upload the file to the SPIFFS filesystem using PlatformIO.
 

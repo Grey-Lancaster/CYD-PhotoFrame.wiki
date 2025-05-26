@@ -39,6 +39,52 @@ The **CYD PhotoFrame** is a feature-packed photo frame project designed to displ
 
 ---
 
+# Preparing Files
+
+### Images
+- Resize images to **320x240 pixels** for optimal display.
+- Save images in `.jpg` format.
+- Place images on the MicroSD card or upload them via the web interface.
+
+### Audio
+- Convert audio to `.wav` or `.mp3` format using tools like [Audacity](https://www.audacityteam.org/).
+- Save audio files to the MicroSD card or upload them via the web interface.
+
+### Vanity Screen
+- Create a custom welcome screen (`vanity.jpg`) sized to **320x240 pixels**.
+- Upload the file to the SPIFFS filesystem using PlatformIO.
+
+# Flashing Firmware
+
+### Using PlatformIO
+1. Open the project in PlatformIO.
+2. Connect the CYD board to your computer via USB.
+3. Select the appropriate environment (CYD or CYD2) in `platformio.ini`.
+4. Click "Upload" to flash the firmware.
+
+# Troubleshooting
+
+### Common Issues
+
+#### Issue: No COM Port Detected
+- Ensure the CH340 drivers are installed.
+- Try a different USB cable or port.
+
+#### Issue: WiFi Configuration Fails
+- Double-check the ESP32 AP name and password.
+- Reset the device and try again.
+
+#### Issue: Images Don’t Display
+- Ensure images are resized to **320x240 pixels**.
+- Verify the SD card is formatted as FAT32.
+
+#### Issue: Audio Doesn’t Play
+- Ensure audio files are in `.wav` or `.mp3` format.
+- Check the file path and SD card integrity.
+
+For additional help, open a GitHub issue.
+
+
 ## About
 
 Developed by **Grey Lancaster**. Special thanks to the open-source community for their tools and libraries that make this project possible.

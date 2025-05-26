@@ -50,6 +50,29 @@ The **CYD PhotoFrame** is a feature-packed photo frame project designed to displ
 - Convert audio to `.wav` or `.mp3` format using tools like [Audacity](https://www.audacityteam.org/).
 - Save audio files to the MicroSD card or upload them via the web interface.
 
+## 🛠️ Exporting `music.wav` from Audacity
+
+To prepare a compatible `.wav` file for the CYD PhotoFrame:
+
+1. Open or import your audio in **Audacity**.
+2. Go to **File > Export > Export as WAV**.
+3. In the **Export Audio** dialog, use the following settings:
+
+   - **File name**: `music.wav`
+   - **Format**: WAV (Microsoft)
+   - **Channels**: Mono
+   - **Sample Rate**: 44100 Hz
+   - **Encoding**: Signed 16-bit PCM
+
+4. Click **Export** to save the file.
+
+> ✅ These settings ensure compatibility with the ESP32 audio playback library.
+
+### 🎧 Screenshot Example
+
+![Exporting music.wav from Audacity](audacity.png)
+
+
 ### Vanity Screen
 - Create a custom welcome screen (`vanity.jpg`) sized to **320x240 pixels**.
 - Upload the file to the SPIFFS filesystem using PlatformIO.
